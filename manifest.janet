@@ -8,5 +8,4 @@
    :entry "main.janet"
    :languages ["latex"]
    :extensions {"latex" ["tex" "sty" "cls"]}
-   :lsp {"latex" {:single-file true}}
    :capabilities [:process-execution :editor-access]})
